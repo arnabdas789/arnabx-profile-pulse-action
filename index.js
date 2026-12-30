@@ -1,0 +1,1 @@
+const fs=require('fs'),https=require('https');const u=process.env.GITHUB_REPOSITORY_OWNER;https.get({hostname:'github.com',path:'/users/'+u,headers:{'User-Agent':'gh-action'}},r=>{let b='';r.on('data',c=>b+=c);r.on('end',()=>{const j=JSON.parse(b);console.log('Repos:',j.public_repos,'Followers:',j.followers);});});

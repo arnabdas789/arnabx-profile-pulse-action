@@ -1,0 +1,5 @@
+name: 'GitHub Profile Live Stats'
+description: 'Update GitHub profile README with live repo and star counts'
+runs:
+  using: 'node20'
+  main: 'index.js'
